@@ -1,0 +1,150 @@
+<section class="section section--light home-contact-cta" id="contact-cta" aria-labelledby="home-contact-cta-title">
+  <div class="container">
+    <div class="home-contact-cta__grid">
+      <div class="home-contact-cta__intro" data-animate>
+        {{> section-label label="Contact"}}
+        <h2 class="section__title home-contact-cta__title" id="home-contact-cta-title">Let’s find out what we can do for you!</h2>
+        <p class="section__text home-contact-cta__text">Tell us about your needs</p>
+      </div>
+      <div class="home-contact-cta__form" data-animate>
+        <form class="form" data-contact-form action="https://formsubmit.co/fe32bddef74ae19327c8af35d42aa9b5" method="POST" target="contact-form-response">
+          <input type="hidden" name="_subject" value="New website enquiry — CodExpert" />
+          <input type="hidden" name="_next" data-contact-form-next />
+          <input type="hidden" name="_captcha" value="false" />
+          <input
+            class="form__honeypot"
+            type="text"
+            name="_honey"
+            tabindex="-1"
+            autocomplete="off"
+            aria-hidden="true"
+          />
+          <div class="form__grid form__grid--2">
+            <div class="form-field">
+              <label class="form-field__label form-field__label--required" for="home-contact-name">Name</label>
+              <input
+                class="form-field__control"
+                id="home-contact-name"
+                name="name"
+                type="text"
+                autocomplete="name"
+                placeholder="Your name"
+                required
+              />
+            </div>
+            <div class="form-field">
+              <label class="form-field__label form-field__label--required" for="home-contact-email">Email</label>
+              <input
+                class="form-field__control"
+                id="home-contact-email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                placeholder="you@company.com"
+                required
+              />
+            </div>
+            <div class="form-field">
+              <label class="form-field__label form-field__label--required" for="home-contact-phone">Phone Number</label>
+              <input
+                class="form-field__control"
+                id="home-contact-phone"
+                name="phone"
+                type="tel"
+                autocomplete="tel"
+                placeholder="Your phone number"
+                required
+              />
+            </div>
+            <div class="form-field">
+              <label class="form-field__label form-field__label--required" for="home-contact-service">Service</label>
+              <div class="form-field__select">
+                <select
+                  class="form-field__control form-field__control--select"
+                  id="home-contact-service"
+                  name="service"
+                  required
+                >
+                  <option value="">Select a service</option>
+                  {{#each services}}
+                  <option value="{{slug}}">{{title}}</option>
+                  {{/each}}
+                </select>
+                <span class="form-field__select-arrow" aria-hidden="true"></span>
+              </div>
+            </div>
+            <div class="form-field form-field--full">
+              <label class="form-field__label form-field__label--required" for="home-contact-message">Project details</label>
+              <textarea
+                class="form-field__control form-field__control--textarea"
+                id="home-contact-message"
+                name="message"
+                rows="5"
+                placeholder="What are you building?"
+                required
+              ></textarea>
+              <p class="form-field__hint">
+                Share goals, scope and any deadline you are working towards.
+              </p>
+            </div>
+            <div class="form-field form-field--full">
+              <label class="form-field__label form-field__label--required" for="home-contact-captcha">Captcha</label>
+              <div class="home-contact-cta__captcha" data-contact-form-captcha>
+                <p class="home-contact-cta__captcha-question" data-contact-form-captcha-question>…</p>
+                <input
+                  class="form-field__control"
+                  id="home-contact-captcha"
+                  name="captcha"
+                  type="text"
+                  inputmode="numeric"
+                  autocomplete="off"
+                  required
+                />
+              </div>
+              <p class="form-field__hint">Solve the simple math question to submit.</p>
+            </div>
+          </div>
+          <div class="form__actions">
+            <button class="button button--primary" type="submit">Send enquiry</button>
+            <p
+              class="form__note"
+              data-contact-form-status
+              role="status"
+              aria-live="polite"
+              aria-atomic="true"
+              hidden
+            ></p>
+          </div>
+        </form>
+        <iframe
+          name="contact-form-response"
+          title="Contact form response"
+          data-contact-form-response
+          hidden
+        ></iframe>
+        <dialog
+          class="contact-thanks"
+          data-contact-thanks-dialog
+          aria-labelledby="contact-thanks-title"
+        >
+          <div class="contact-thanks__content">
+            <p class="contact-thanks__label">Enquiry received</p>
+            <h2 class="contact-thanks__title" id="contact-thanks-title">
+              Thank you!
+            </h2>
+            <p class="contact-thanks__message">
+              Your enquiry has been sent. We’ll be in touch soon.
+            </p>
+            <button
+              class="button button--primary contact-thanks__close"
+              type="button"
+              data-contact-thanks-close
+            >
+              Close
+            </button>
+          </div>
+        </dialog>
+      </div>
+    </div>
+  </div>
+</section>

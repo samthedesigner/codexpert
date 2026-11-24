@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+{{> head}}
+<body>
+  {{> header}}
+  <main id="main" class="site-main">
+    <section class="page-hero">
+      <div class="container" data-parallax="32">
+        {{> section-label label="Work"}}
+        <h1 class="page-hero__title">Selected work.</h1>
+        <p class="page-hero__text" data-animate>
+          Placeholder intro. Case studies, outcomes and project details will be
+          published here.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" data-parallax="32">
+        <div class="work-grid" data-animate="stagger">
+          {{> work-card title="Project placeholder" tags="Placeholder category"}}
+          {{> work-card title="Project placeholder" tags="Placeholder category"}}
+          {{> work-card title="Project placeholder" tags="Placeholder category"}}
+        </div>
+      </div>
+    </section>
+  </main>
+  {{> cursor}}
+  {{> footer}}
+</body>
+</html>

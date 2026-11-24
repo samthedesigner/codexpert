@@ -1,0 +1,142 @@
+@use '../tokens' as *;
+
+.form {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.form__honeypot {
+  display: none;
+}
+
+.form__grid {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.form-field {
+  display: grid;
+  gap: var(--space-2);
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.form-field__label {
+  color: var(--color-white);
+  font-size: var(--text-small);
+  font-weight: var(--font-weight-medium);
+  letter-spacing: var(--tracking-small);
+}
+
+.form-field__label--required::after {
+  content: ' *';
+  color: var(--color-danger);
+}
+
+.form-field__control {
+  width: 100%;
+  min-height: var(--space-6);
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-surface);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-ui);
+  color: var(--color-white);
+  transition: border-color var(--duration-micro) var(--ease-transition);
+}
+
+.form-field__control::placeholder {
+  color: var(--color-white);
+  opacity: 0.55;
+}
+
+.form-field__control:hover {
+  border-color: var(--color-gray);
+}
+
+.form-field__control:focus {
+  border-color: var(--color-blue);
+}
+
+.form-field__control--textarea {
+  min-height: var(--space-9);
+  resize: vertical;
+}
+
+.form-field__control--select {
+  color-scheme: dark;
+  appearance: none;
+  padding-inline-end: var(--space-6);
+}
+
+.form-field__select {
+  position: relative;
+}
+
+.form-field__select-arrow {
+  position: absolute;
+  top: 50%;
+  inset-inline-end: var(--space-4);
+  width: 0.55rem;
+  height: 0.55rem;
+  border-inline-end: var(--border-width) solid currentColor;
+  border-block-end: var(--border-width) solid currentColor;
+  transform: translateY(-70%) rotate(45deg);
+  pointer-events: none;
+}
+
+.form-field__hint {
+  color: var(--color-white);
+  font-size: var(--text-small);
+}
+
+.form-field--choice {
+  gap: var(--space-3);
+}
+
+.form-field--choice legend {
+  padding: 0;
+}
+
+.form-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.form-choice {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--color-white);
+}
+
+.form-choice input {
+  width: var(--space-3);
+  height: var(--space-3);
+  margin: 0;
+  accent-color: var(--color-blue);
+}
+
+.form__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.form__note {
+  color: var(--color-white);
+  font-size: var(--text-small);
+}
+
+@include respond(md) {
+  .form__grid--2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .form-field--full {
+    grid-column: 1 / -1;
+  }
+}

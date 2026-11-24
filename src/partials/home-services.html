@@ -1,0 +1,75 @@
+<section class="section section--light home-services" id="services" aria-labelledby="services-title">
+  <div class="container">
+    <div class="home-services__header" data-animate>
+      <div class="home-services__intro">
+        {{> section-label label="Services"}}
+        <h2 class="section__title home-services__title" id="services-title">
+          Websites, apps and integrations — built to last.
+        </h2>
+      </div>
+      <div class="home-services__lead">
+        <p class="section__text home-services__text">
+          Placeholder copy. Describe the agency's core offer, process and the
+          outcomes clients can expect.
+        </p>
+        <a class="home-services__link" href="/services.html">
+          <span>Explore all services</span>
+          <span class="home-services__link-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+    <div
+      class="home-services__carousel"
+      data-services-carousel
+      role="region"
+      aria-roledescription="carousel"
+      aria-labelledby="services-title"
+    >
+      <div
+        class="home-services__carousel-controls"
+        role="group"
+        aria-label="Carousel controls"
+      >
+        <button
+          class="home-services__carousel-control"
+          type="button"
+          data-services-previous
+          aria-label="Previous services"
+          aria-controls="home-services-track"
+        >
+          <span aria-hidden="true">←</span>
+        </button>
+        <button
+          class="home-services__carousel-control"
+          type="button"
+          data-services-toggle
+          aria-label="Pause autoplay"
+          aria-pressed="false"
+          aria-controls="home-services-track"
+        >
+          <span data-services-toggle-icon aria-hidden="true">Ⅱ</span>
+        </button>
+        <button
+          class="home-services__carousel-control"
+          type="button"
+          data-services-next
+          aria-label="Next services"
+          aria-controls="home-services-track"
+        >
+          <span aria-hidden="true">→</span>
+        </button>
+      </div>
+      <ul
+        class="service-list home-services__list"
+        id="home-services-track"
+        data-services-track
+        tabindex="0"
+        aria-label="Services"
+      >
+        {{#each services}}
+        {{> service-card title=title description=description icon=icon slug=slug index=@index}}
+        {{/each}}
+      </ul>
+    </div>
+  </div>
+</section>

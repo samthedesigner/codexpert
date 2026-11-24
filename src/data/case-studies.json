@@ -1,0 +1,248 @@
+[
+  {
+    "id": "case-01",
+    "title": "Project placeholder · Web platform",
+    "tags": "Placeholder category",
+    "variant": "a",
+    "client": "Placeholder client",
+    "year": "2026",
+    "services": "Web Development, SEO",
+    "summary": "Placeholder summary. Replace this line with a one-sentence description of the project and the outcome it delivered.",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Placeholder overview. Use this block to describe the project background, the team involved and the scope that was agreed."
+      },
+      {
+        "type": "heading",
+        "text": "The challenge"
+      },
+      {
+        "type": "paragraph",
+        "text": "Placeholder challenge. Outline the problem the client faced and the constraints the project had to work within."
+      },
+      {
+        "type": "heading",
+        "text": "What we did"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Placeholder approach item one.",
+          "Placeholder approach item two.",
+          "Placeholder approach item three."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Placeholder result. Add the measurable outcome here once real project data is available."
+      }
+    ],
+    "label": "Web platform"
+  },
+  {
+    "id": "case-02",
+    "title": "Project placeholder · Commerce",
+    "tags": "Placeholder category",
+    "variant": "b",
+    "client": "Placeholder client",
+    "year": "2026",
+    "services": "Custom Theme Development, Custom Checkout",
+    "summary": "Placeholder summary. Replace this line with a one-sentence description of the project and the outcome it delivered.",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Placeholder overview. Use this block to describe the project background, the team involved and the scope that was agreed."
+      },
+      {
+        "type": "heading",
+        "text": "The challenge"
+      },
+      {
+        "type": "paragraph",
+        "text": "Placeholder challenge. Outline the problem the client faced and the constraints the project had to work within."
+      },
+      {
+        "type": "heading",
+        "text": "What we did"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Placeholder approach item one.",
+          "Placeholder approach item two.",
+          "Placeholder approach item three."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Placeholder result. Add the measurable outcome here once real project data is available."
+      }
+    ],
+    "label": "Commerce"
+  },
+  {
+    "id": "case-03",
+    "title": "Project placeholder · Product dashboard",
+    "tags": "Placeholder category",
+    "variant": "c",
+    "client": "Placeholder client",
+    "year": "2026",
+    "services": "Web App, Product Design",
+    "summary": "Placeholder summary. Replace this line with a one-sentence description of the project and the outcome it delivered.",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Placeholder overview. Use this block to describe the project background, the team involved and the scope that was agreed."
+      },
+      {
+        "type": "heading",
+        "text": "The challenge"
+      },
+      {
+        "type": "paragraph",
+        "text": "Placeholder challenge. Outline the problem the client faced and the constraints the project had to work within."
+      },
+      {
+        "type": "heading",
+        "text": "What we did"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Placeholder approach item one.",
+          "Placeholder approach item two.",
+          "Placeholder approach item three."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Placeholder result. Add the measurable outcome here once real project data is available."
+      }
+    ],
+    "label": "Product dashboard"
+  },
+  {
+    "id": "case-04",
+    "title": "Project placeholder · Studio site",
+    "tags": "Placeholder category",
+    "variant": "b",
+    "client": "Placeholder client",
+    "year": "2026",
+    "services": "Headless Development, Motion",
+    "summary": "Placeholder summary. Replace this line with a one-sentence description of the project and the outcome it delivered.",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Placeholder overview. Use this block to describe the project background, the team involved and the scope that was agreed."
+      },
+      {
+        "type": "heading",
+        "text": "The challenge"
+      },
+      {
+        "type": "paragraph",
+        "text": "Placeholder challenge. Outline the problem the client faced and the constraints the project had to work within."
+      },
+      {
+        "type": "heading",
+        "text": "What we did"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Placeholder approach item one.",
+          "Placeholder approach item two.",
+          "Placeholder approach item three."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Placeholder result. Add the measurable outcome here once real project data is available."
+      }
+    ],
+    "label": "Studio site"
+  },
+  {
+    "id": "case-05",
+    "title": "Project placeholder · Mobile app",
+    "tags": "Placeholder category",
+    "variant": "a",
+    "client": "Placeholder client",
+    "year": "2026",
+    "services": "Web/Mobile App, Product Design",
+    "summary": "Placeholder summary. Replace this line with a one-sentence description of the project and the outcome it delivered.",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Placeholder overview. Use this block to describe the project background, the team involved and the scope that was agreed."
+      },
+      {
+        "type": "heading",
+        "text": "The challenge"
+      },
+      {
+        "type": "paragraph",
+        "text": "Placeholder challenge. Outline the problem the client faced and the constraints the project had to work within."
+      },
+      {
+        "type": "heading",
+        "text": "What we did"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Placeholder approach item one.",
+          "Placeholder approach item two.",
+          "Placeholder approach item three."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Placeholder result. Add the measurable outcome here once real project data is available."
+      }
+    ],
+    "label": "Mobile app"
+  },
+  {
+    "id": "case-06",
+    "title": "Project placeholder · Design system",
+    "tags": "Placeholder category",
+    "variant": "c",
+    "client": "Placeholder client",
+    "year": "2026",
+    "services": "Design System, Site Optimization",
+    "summary": "Placeholder summary. Replace this line with a one-sentence description of the project and the outcome it delivered.",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Placeholder overview. Use this block to describe the project background, the team involved and the scope that was agreed."
+      },
+      {
+        "type": "heading",
+        "text": "The challenge"
+      },
+      {
+        "type": "paragraph",
+        "text": "Placeholder challenge. Outline the problem the client faced and the constraints the project had to work within."
+      },
+      {
+        "type": "heading",
+        "text": "What we did"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Placeholder approach item one.",
+          "Placeholder approach item two.",
+          "Placeholder approach item three."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Placeholder result. Add the measurable outcome here once real project data is available."
+      }
+    ],
+    "label": "Design system"
+  }
+]

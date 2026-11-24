@@ -1,0 +1,18 @@
+@use '../tokens' as *;
+
+.service-list {
+  display: grid;
+  gap: var(--space-4);
+}
+
+@include respond(md) {
+  .service-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@include respond(xl) {
+  .service-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

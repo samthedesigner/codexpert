@@ -1,0 +1,52 @@
+@use '../tokens' as *;
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--space-6);
+  padding: 0 var(--space-6);
+  border: var(--border-width) solid transparent;
+  border-radius: var(--radius-pill);
+  font-size: var(--text-body);
+  font-weight: var(--font-weight-medium);
+  line-height: 1;
+  text-align: center;
+  white-space: nowrap;
+  transition:
+    background-color var(--duration-micro) var(--ease-transition),
+    border-color var(--duration-micro) var(--ease-transition),
+    color var(--duration-micro) var(--ease-transition);
+}
+
+.button--primary {
+  background: var(--color-blue);
+  color: var(--color-white);
+}
+
+.button--primary:hover,
+.button--primary.is-hover {
+  background: var(--color-blue-hover);
+}
+
+.button--secondary {
+  border-color: var(--color-border);
+  color: var(--color-white);
+}
+
+.button--secondary:hover,
+.button--secondary.is-hover {
+  border-color: var(--color-blue);
+  color: var(--color-blue);
+}
+
+.button.is-focus {
+  outline: calc(var(--border-width) * 2) solid var(--color-blue);
+  outline-offset: var(--space-1);
+}
+
+@include respond(md) {
+  .button {
+    min-height: calc(var(--space-6) + var(--space-1));
+  }
+}

@@ -1,0 +1,41 @@
+@use '../tokens' as *;
+
+.contact-layout {
+  display: grid;
+  gap: var(--space-8);
+}
+
+.contact-details {
+  display: grid;
+  gap: var(--space-5);
+  font-style: normal;
+}
+
+.contact-details__label {
+  display: block;
+  margin-bottom: var(--space-1);
+  color: var(--color-white);
+  font-size: var(--text-small);
+  font-weight: var(--font-weight-medium);
+  letter-spacing: var(--tracking-small);
+}
+
+.contact-details a {
+  color: var(--color-blue);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.contact-details__note {
+  max-width: 48ch;
+}
+
+.contact-layout .section__header {
+  margin-bottom: 0;
+}
+
+@include respond(lg) {
+  .contact-layout {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  }
+}

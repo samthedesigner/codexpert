@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+{{> head}}
+<body class="styleguide-page">
+  {{> header}}
+  <main id="main" class="site-main">
+    <section class="page-hero styleguide-hero">
+      <div class="container">
+        {{> section-label label="Style guide"}}
+        <h1 class="page-hero__title">Component library.</h1>
+        <p class="page-hero__text">
+          Hidden reference for CodExpert components, states and tokens. Not
+          linked in navigation and excluded from search.
+        </p>
+        <ul class="styleguide-meta">
+          <li>Internal</li>
+          <li>No index</li>
+          <li>Tokens only</li>
+        </ul>
+      </div>
+    </section>
+
+    <nav class="styleguide-nav" aria-label="Style guide sections">
+      <div class="container styleguide-nav__inner">
+        <a href="#header">Header</a>
+        <a href="#buttons">Buttons</a>
+        <a href="#section-label">Section label</a>
+        <a href="#service-card">Service card</a>
+        <a href="#work-card">Work card</a>
+        <a href="#faq">FAQ</a>
+        <a href="#form">Form fields</a>
+        <a href="#cursor">Cursor</a>
+        <a href="#footer">Footer</a>
+      </div>
+    </nav>
+
+    <section class="section styleguide-section" id="header">
+      <div class="container">
+        <div class="styleguide-section__header">
+          {{> section-label label="01 / Header"}}
+          <h2 class="styleguide-section__title">Header</h2>
+          <p class="styleguide-section__text">
+            Fixed on every page. Wordmark left, primary navigation and project
+            CTA right. The live header is fixed at the top of this page.
+          </p>
+        </div>
+        <div class="styleguide-specimen">
+          <p class="styleguide-specimen__label">Preview</p>
+          <div class="styleguide-header-preview" aria-hidden="true">
+            <span class="wordmark">
+              <span class="wordmark__mark">&lt;</span>
+              <span>Cod</span>
+              <span class="wordmark__accent">Expert</span>
+              <span class="wordmark__mark">/&gt;</span>
+            </span>
+            <div class="styleguide-header-preview__nav">
+              <span>Services</span>
+              <span>Work</span>
+              <span>About</span>
+              <span>Contact</span>
+              <span class="button button--primary">Start a project</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--surface styleguide-section" id="buttons">
+      <div class="container">
+        <div class="styleguide-section__header">
+          {{> section-label label="02 / Buttons"}}
+          <h2 class="styleguide-section__title">Buttons</h2>
+          <p class="styleguide-section__text">
+            Primary for the main action, secondary for a quieter alternative.
+            States shown: default, hover and focus.
+          </p>
+        </div>
+        <div class="styleguide-grid styleguide-grid--2">
+          <div class="styleguide-specimen">
+            <p class="styleguide-specimen__label">Primary</p>
+            <div class="styleguide-row">
+              <a class="button button--primary" href="#buttons">Start a project</a>
+              <span class="button button--primary is-hover">Hover</span>
+              <span class="button button--primary is-focus">Focus</span>
+            </div>
+          </div>
+          <div class="styleguide-specimen">
+            <p class="styleguide-specimen__label">Secondary</p>
+            <div class="styleguide-row">
+              <a class="button button--secondary" href="#buttons">Explore services</a>
+              <span class="button button--secondary is-hover">Hover</span>
+              <span class="button button--secondary is-focus">Focus</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section styleguide-section" id="section-label">
+      <div class="container">
+        <div class="styleguide-section__header">
+          {{> section-label label="03 / Section label"}}
+          <h2 class="styleguide-section__title">Section label</h2>
+          <p class="styleguide-section__text">
+            Small code-style marker for section context. Blue brackets carry the
+            accent.
+          </p>
+        </div>
+        <div class="styleguide-specimen">
+          <p class="styleguide-specimen__label">Default</p>
+          <div class="styleguide-row">
+            {{> section-label label="Services"}}
+            {{> section-label label="Selected work"}}
+            {{> section-label label="Digital Agency"}}
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section styleguide-section" id="service-card">
+      <div class="container">
+        <div class="styleguide-section__header">
+          {{> section-label label="04 / Service card"}}
+          <h2 class="styleguide-section__title">Service card</h2>
+          <p class="styleguide-section__text">
+            Surface card with number, icon, title, description and a contact
+            link. Hover lifts the card and turns the border blue.
+          </p>
+        </div>
+        <ul class="service-list">
+          {{#with services.[0]}}
+          {{> service-card title=title description=description icon=icon slug=slug index=0}}
+          {{/with}}
+          {{#with services.[1]}}
+          {{> service-card title=title description=description icon=icon slug=slug index=1}}
+          {{/with}}
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--surface styleguide-section" id="work-card">
+      <div class="container">
+        <div class="styleguide-section__header">
+          {{> section-label label="05 / Work card"}}
+          <h2 class="styleguide-section__title">Work card</h2>
+          <p class="styleguide-section__text">
+            Large media area with title and category tags. Hover reveals the
+            project action and lifts the image.
+          </p>
+        </div>
+        <div class="styleguide-grid styleguide-grid--2">
+          {{> work-card title="Project placeholder" tags="Placeholder category"}}
+          {{> work-card title="Project placeholder" tags="Placeholder category"}}
+        </div>
+      </div>
+    </section>
+
+    <section class="section styleguide-section" id="faq">
+      <div class="container">
+        <div class="styleguide-section__header">
+          {{> section-label label="06 / FAQ"}}
+          <h2 class="styleguide-section__title">FAQ accordion</h2>
+          <p class="styleguide-section__text">
+            Native details and summary elements. No JavaScript required.
+          </p>
+        </div>
+        <div class="faq-list">
+          {{> faq-item question="What does a project include?" answer="Placeholder answer. Outline discovery, design, build, launch and the support that follows." open=true}}
+          {{> faq-item question="How long does a typical project take?" answer="Placeholder answer. Add a realistic range and explain what affects the timeline."}}
+          {{> faq-item question="Can you work with our existing stack?" answer="Placeholder answer. Describe the platforms and integrations the team supports."}}
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--surface styleguide-section" id="form">
+      <div class="container">
+        <div class="styleguide-section__header">
+          {{> section-label label="07 / Form fields"}}
+          <h2 class="styleguide-section__title">Form fields</h2>
+          <p class="styleguide-section__text">
+            Text, email, select, textarea, checkbox and radio controls. Static
+            demo only — no data is submitted.
+          </p>
+        </div>
+        <form class="form" novalidate>
+          <div class="form__grid form__grid--2">
+            <div class="form-field">
+              <label class="form-field__label" for="sg-name">Name</label>
+              <input
+                class="form-field__control"
+                id="sg-name"
+                name="name"
+                type="text"
+                autocomplete="name"
+                placeholder="Your name"
+              />
+            </div>
+            <div class="form-field">
+              <label class="form-field__label" for="sg-email">Email</label>
+              <input
+                class="form-field__control"
+                id="sg-email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                placeholder="you@company.com"
+              />
+            </div>
+            <div class="form-field">
+              <label class="form-field__label" for="sg-service">Service</label>
+              <select
+                class="form-field__control form-field__control--select"
+                id="sg-service"
+                name="service"
+              >
+                <option value="">Select a service</option>
+                {{#each services}}
+                <option value="{{slug}}">{{title}}</option>
+                {{/each}}
+              </select>
+            </div>
+            <div class="form-field">
+              <label class="form-field__label" for="sg-budget">Budget</label>
+              <select
+                class="form-field__control form-field__control--select"
+                id="sg-budget"
+                name="budget"
+              >
+                <option value="">Select a range</option>
+                <option value="under-10k">Under $10k</option>
+                <option value="10-25k">$10k – $25k</option>
+                <option value="25-50k">$25k – $50k</option>
+                <option value="50k-plus">$50k+</option>
+              </select>
+            </div>
+            <div class="form-field form-field--full">
+              <label class="form-field__label" for="sg-message">Project details</label>
+              <textarea
+                class="form-field__control form-field__control--textarea"
+                id="sg-message"
+                name="message"
+                rows="5"
+                placeholder="What are you building?"
+              ></textarea>
+              <p class="form-field__hint">
+                Share goals, scope and any deadline you are working towards.
+              </p>
+            </div>
+            <fieldset class="form-field form-field--choice form-field--full">
+              <legend class="form-field__label">Preferences</legend>
+              <div class="form-choices">
+                <label class="form-choice">
+                  <input type="checkbox" name="updates" />
+                  <span>Product updates</span>
+                </label>
+                <label class="form-choice">
+                  <input type="checkbox" name="newsletter" />
+                  <span>Newsletter</span>
+                </label>
+              </div>
+            </fieldset>
+            <fieldset class="form-field form-field--choice form-field--full">
+              <legend class="form-field__label">Preferred contact</legend>
+              <div class="form-choices">
+                <label class="form-choice">
+                  <input type="radio" name="contact" value="email" checked />
+                  <span>Email</span>
+                </label>
+                <label class="form-choice">
+                  <input type="radio" name="contact" value="phone" />
+                  <span>Phone</span>
+                </label>
+              </div>
+            </fieldset>
+          </div>
+          <div class="form__actions">
+            <button class="button button--primary" type="button">Send enquiry</button>
+            <button class="button button--secondary" type="reset">Reset</button>
+            <p class="form__note">Static demo. No data is submitted.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section styleguide-section" id="cursor">
+      <div class="container">
+        <div class="styleguide-section__header">
+          {{> section-label label="08 / Cursor"}}
+          <h2 class="styleguide-section__title">Custom cursor</h2>
+          <p class="styleguide-section__text">
+            Desktop pointer only. The blue dot follows the pointer and the ring
+            grows on interactive elements. Pointer tracking is wired in a later
+            motion task.
+          </p>
+        </div>
+        <div class="styleguide-cursor-grid">
+          <div class="styleguide-cursor-stage">
+            <span class="styleguide-cursor-stage__label">Default</span>
+            {{> cursor}}
+            <span class="styleguide-cursor-stage__note">Desktop pointer only</span>
+          </div>
+          <div class="styleguide-cursor-stage">
+            <span class="styleguide-cursor-stage__label">Active</span>
+            {{> cursor active=true}}
+            <span class="styleguide-cursor-stage__note">Desktop pointer only</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--surface styleguide-section" id="footer">
+      <div class="container">
+        <div class="styleguide-section__header">
+          {{> section-label label="09 / Footer"}}
+          <h2 class="styleguide-section__title">Footer</h2>
+          <p class="styleguide-section__text">
+            Live component at the end of this page. Big wordmark, services list,
+            contact and small print.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+  {{> footer}}
+</body>
+</html>

@@ -1,0 +1,35 @@
+<section class="section section--surface selected-work" id="selected-work" aria-labelledby="selected-work-title">
+  <div class="container" data-parallax="32">
+    <div class="selected-work__header" data-animate>
+      <div class="selected-work__intro">
+        {{> section-label label="Selected work"}}
+        <h2 class="section__title selected-work__title" id="selected-work-title">Selected work</h2>
+      </div>
+      <div class="selected-work__lead">
+        <p class="section__text selected-work__text">
+          Placeholder case studies. Open a card to read the full detail. Real
+          project work will be published here.
+        </p>
+        <a class="selected-work__link" href="/work.html">
+          <span>View work</span>
+          <span class="selected-work__link-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+
+    {{#if caseStudies.length}}
+    <div class="case-collage" data-animate="stagger">
+      {{#each caseStudies}}
+      {{> case-card}}
+      {{/each}}
+    </div>
+    {{else}}
+    <div class="selected-work__empty" data-animate>
+      <span class="selected-work__empty-mark" aria-hidden="true">&lt;/&gt;</span>
+      <p class="selected-work__empty-text">Case studies are on the way.</p>
+    </div>
+    {{/if}}
+  </div>
+
+  {{> case-modal}}
+</section>

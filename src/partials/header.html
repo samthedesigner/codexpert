@@ -1,0 +1,60 @@
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-site-header>
+  <div class="container site-header__inner">
+    <a class="wordmark" href="/index.html" aria-label="CodExpert — home">
+      <span class="wordmark__mark" aria-hidden="true">&lt;</span>
+      <span aria-hidden="true">Cod</span>
+      <span class="wordmark__accent" aria-hidden="true">Expert</span>
+      <span class="wordmark__mark" aria-hidden="true">/&gt;</span>
+    </a>
+    <button
+      class="site-header__toggle"
+      type="button"
+      aria-expanded="false"
+      aria-controls="primary-nav"
+      data-menu-toggle
+    >
+      <span class="site-header__toggle-label">Menu</span>
+      <span class="site-header__toggle-icon" aria-hidden="true"></span>
+    </button>
+    <nav class="site-nav" id="primary-nav" aria-label="Primary">
+      <ul class="site-nav__list">
+        <li>
+          <a
+            class="site-nav__link{{#if (eq page 'services')}} is-active{{/if}}"
+            href="/services.html"
+            {{#if (eq page 'services')}}aria-current="page"{{/if}}
+            >Services</a
+          >
+        </li>
+        <li>
+          <a
+            class="site-nav__link{{#if (eq page 'work')}} is-active{{/if}}"
+            href="/work.html"
+            {{#if (eq page 'work')}}aria-current="page"{{/if}}
+            >Work</a
+          >
+        </li>
+        <li>
+          <a
+            class="site-nav__link{{#if (eq page 'about')}} is-active{{/if}}"
+            href="/about.html"
+            {{#if (eq page 'about')}}aria-current="page"{{/if}}
+            >About</a
+          >
+        </li>
+        <li>
+          <a
+            class="site-nav__link{{#if (eq page 'contact')}} is-active{{/if}}"
+            href="/contact.html"
+            {{#if (eq page 'contact')}}aria-current="page"{{/if}}
+            >Contact</a
+          >
+        </li>
+      </ul>
+      <a class="button button--primary site-nav__cta" href="/contact.html"
+        >Start a project</a
+      >
+    </nav>
+  </div>
+</header>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+{{> head}}
+<body>
+  {{> header}}
+  <main id="main" class="site-main">
+    <section class="page-hero">
+      <div class="container" data-parallax="32">
+        {{> section-label label="About"}}
+        <h1 class="page-hero__title">A digital agency focused on what ships.</h1>
+        <p class="page-hero__text" data-animate>
+          Placeholder intro. Explain who CodExpert is, how the team works and
+          what clients can expect.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" data-parallax="32">
+        <div class="section__header" data-animate>
+          {{> section-label label="Who we are"}}
+          <h2 class="section__title">A small team with a wide skill set.</h2>
+          <p class="section__text">
+            Placeholder copy. Add the agency story, team background and the kind
+            of work the team is known for.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--surface">
+      <div class="container" data-parallax="32">
+        <div class="section__header" data-animate>
+          {{> section-label label="How we work"}}
+          <h2 class="section__title">Clear process. No surprises.</h2>
+          <p class="section__text">
+            Placeholder copy. Describe the process from discovery through
+            launch, and how communication works.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+  {{> cursor}}
+  {{> footer}}
+</body>
+</html>

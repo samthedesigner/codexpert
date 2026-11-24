@@ -9,6 +9,7 @@ Mood: premium, corporate, modern, technical. Dark-first with confident blue acce
 | `--color-blue` | `#3B82F6` | Accent, links, buttons, highlights |
 | `--color-gray` | `#6B7280` | Secondary text, borders, muted UI |
 | `--color-white` | `#FFFFFF` | Text on dark, light sections |
+| `--color-service-card-active` | `#EBF4FF` | Centered active service card |
 
 Allowed derived shades (only these):
 - `--color-surface`: `#1A1A1A` (cards on black)
@@ -16,6 +17,7 @@ Allowed derived shades (only these):
 - `--color-blue-hover`: `#2563EB`
 - `--color-blue-glow`: `rgba(59,130,246,0.35)` (glows, Three.js accents)
 - `--color-light`: `#F5F6F8` (light section background)
+- `--color-service-card-active`: `#EBF4FF` (active service card only)
 
 Rules: black dominates, blue is used sparingly (one accent per view), gray is for supporting text. Text contrast must meet WCAG AA. No gradients except a subtle blue glow behind the hero.
 
@@ -35,7 +37,7 @@ Rules: black dominates, blue is used sparingly (one accent per view), gray is fo
 - `.container`: `max-width: 1920px; margin-inline: auto; padding-inline: clamp(1.25rem, 5vw, 6rem);`
 - Sections are full-width with their own background; content is inside `.container`.
 - 12-column grid, gap `clamp(1rem, 2vw, 2rem)`.
-- Spacing scale (8px base): 4, 8, 16, 24, 32, 48, 64, 96, 128, 192. Section padding: `clamp(5rem, 12vw, 12rem)` top and bottom.
+- Spacing scale (8px base): 4, 8, 16, 24, 32, 48, 64, 96, 128, 192. Section and footer padding: `clamp(2.5rem, 6vw, 6rem)` top and bottom. Page-hero and homepage-hero outer spacing is halved; the homepage hero retains its `100dvh` minimum height.
 - Breakpoints: 480, 768, 1024, 1440, 1920.
 
 ## Shape and effects
@@ -47,7 +49,7 @@ Rules: black dominates, blue is used sparingly (one accent per view), gray is fo
 - **Header:** fixed, transparent over hero, blurred dark on scroll. Wordmark left, links center or right, "Start a project" button.
 - **Button:** primary (blue fill, white text, hover blue-hover + arrow slides), secondary (1px outline). Height 48-56px, radius 999px. Magnetic hover on desktop only.
 - **Section label:** small mono-style tag, e.g. `<Services/>`, gray with blue brackets.
-- **Service card:** surface background, 16px radius, number, title, one-line description, arrow. Hover: lift 4px, border turns blue.
+- **Service card:** 16px radius, number, title, one-line description, arrow. The homepage carousel spans the viewport and loops infinitely with even spacing. Its centered active card has a light-blue tint and a bottom-aligned 3D enlargement. Hover: lift 4px, border turns blue.
 - **Work card:** large image, title, category tags, reveal on hover.
 - **Footer:** big wordmark, services list, contact, small print.
 - **Cursor (desktop):** small blue dot follower, grows on interactive elements. Hidden on touch devices.

@@ -1,0 +1,20 @@
+@use '../tokens' as *;
+
+.wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0;
+  color: var(--color-white);
+  font-size: var(--wordmark-size);
+  font-weight: var(--font-weight-medium);
+  letter-spacing: -0.02em;
+  line-height: 1;
+}
+
+.wordmark__mark {
+  color: var(--color-white);
+}
+
+.wordmark__accent {
+  color: var(--color-blue);
+}

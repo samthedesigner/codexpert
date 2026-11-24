@@ -1,0 +1,32 @@
+<article class="work-card">
+  {{#if href}}
+  <a class="work-card__link" href="{{href}}">
+  {{else}}
+  <div class="work-card__link">
+  {{/if}}
+    <div class="work-card__media" data-image-reveal>
+      {{#if image}}
+      <img
+        class="work-card__image"
+        src="{{image}}"
+        alt="{{alt}}"
+        loading="lazy"
+      />
+      {{else}}
+      <span class="work-card__placeholder" aria-hidden="true">&lt;/&gt;</span>
+      {{/if}}
+      <span class="work-card__action" aria-hidden="true">
+        View project
+        <span class="work-card__action-arrow">→</span>
+      </span>
+    </div>
+    <div class="work-card__meta">
+      <h2 class="work-card__title">{{title}}</h2>
+      <p class="work-card__tags">{{tags}}</p>
+    </div>
+  {{#if href}}
+  </a>
+  {{else}}
+  </div>
+  {{/if}}
+</article>

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+{{> head}}
+<body>
+  {{> header}}
+  <main id="main" class="site-main">
+    <section class="page-hero">
+      <div class="container" data-parallax="32">
+        {{> section-label label="Services"}}
+        <h1 class="page-hero__title">Services built around outcomes.</h1>
+        <p class="page-hero__text" data-animate>
+          Placeholder intro. Eleven services, one team. Replace this copy with
+          the final services positioning.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" data-parallax="32">
+        <ul class="service-list" data-animate="stagger">
+          {{#each services}}
+          {{> service-card title=title description=description icon=icon slug=slug index=@index}}
+          {{/each}}
+        </ul>
+      </div>
+    </section>
+  </main>
+  {{> cursor}}
+  {{> footer}}
+</body>
+</html>

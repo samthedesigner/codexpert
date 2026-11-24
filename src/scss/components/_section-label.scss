@@ -1,0 +1,16 @@
+@use '../tokens' as *;
+
+.section-label {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.1em;
+  color: var(--color-white);
+  font-size: var(--text-small);
+  font-weight: var(--font-weight-medium);
+  letter-spacing: var(--tracking-small);
+  line-height: 1.4;
+}
+
+.section-label__bracket {
+  color: var(--color-blue);
+}

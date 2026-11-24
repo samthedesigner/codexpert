@@ -1,0 +1,177 @@
+<div
+  class="home-hero__showcase"
+  data-hero-carousel
+  role="region"
+  aria-roledescription="carousel"
+  aria-label="Featured project work"
+>
+  <div class="home-hero__carousel-stage" id="home-hero-projects">
+    {{#if work.length}}
+    {{#each work}}
+    <article
+      class="home-hero__project"
+      data-hero-slide
+      data-position="hidden"
+      role="group"
+      aria-roledescription="slide"
+      aria-label="{{title}}"
+    >
+      <div class="home-hero__project-window">
+        <div class="home-hero__browser-bar" aria-hidden="true">
+          <span class="home-hero__browser-mark">CE</span>
+          <span class="home-hero__browser-url">codexpert / selected work</span>
+          <span class="home-hero__browser-dots"></span>
+        </div>
+        {{#if image}}
+        <img class="home-hero__project-image" src="{{image}}" alt="{{alt}}" loading="lazy" />
+        {{else}}
+        <div class="home-hero__project-fallback">
+          <span>{{tags}}</span>
+          <strong>{{title}}</strong>
+          <small>Project preview</small>
+        </div>
+        {{/if}}
+      </div>
+      <div class="home-hero__project-meta">
+        <div>
+          <span class="home-hero__project-category">{{tags}}</span>
+          <h2 class="home-hero__project-title">{{title}}</h2>
+        </div>
+        {{#if href}}
+        <a
+          class="home-hero__project-link"
+          href="{{href}}"
+          aria-label="View {{title}}"
+        >↗</a>
+        {{/if}}
+      </div>
+    </article>
+    {{/each}}
+    {{else}}
+    <article
+      class="home-hero__project"
+      data-hero-slide
+      data-position="hidden"
+      role="group"
+      aria-roledescription="slide"
+      aria-label="Commerce concept preview"
+    >
+      <div class="home-hero__project-window">
+        <div class="home-hero__browser-bar" aria-hidden="true">
+          <span class="home-hero__browser-mark">CE</span>
+          <span class="home-hero__browser-url">commerce / concept preview</span>
+          <span class="home-hero__browser-dots"></span>
+        </div>
+        <div class="home-hero__mockup home-hero__mockup--commerce" aria-hidden="true">
+          <div class="home-hero__mockup-nav">
+            <strong>FORM / FIELD</strong>
+            <span>SHOP&nbsp;&nbsp; ABOUT&nbsp;&nbsp; BAG</span>
+          </div>
+          <div class="home-hero__mockup-copy">
+            <span>OBJECTS FOR EVERYDAY</span>
+            <strong>Everyday,<br />made artful.</strong>
+            <span class="home-hero__mockup-button">Explore collection&nbsp; ↗</span>
+          </div>
+          <div class="home-hero__mockup-object">
+            <span></span>
+            <i></i>
+            <b></b>
+          </div>
+          <span class="home-hero__mockup-index">01 / CONCEPT</span>
+        </div>
+      </div>
+      <div class="home-hero__project-meta">
+        <div>
+          <span class="home-hero__project-category">CONCEPT PREVIEW</span>
+          <h2 class="home-hero__project-title">Commerce experience</h2>
+        </div>
+        <span class="home-hero__project-link" aria-hidden="true">↗</span>
+      </div>
+    </article>
+
+    <article
+      class="home-hero__project"
+      data-hero-slide
+      data-position="hidden"
+      role="group"
+      aria-roledescription="slide"
+      aria-label="Product dashboard concept preview"
+    >
+      <div class="home-hero__project-window">
+        <div class="home-hero__browser-bar" aria-hidden="true">
+          <span class="home-hero__browser-mark">CE</span>
+          <span class="home-hero__browser-url">product / concept preview</span>
+          <span class="home-hero__browser-dots"></span>
+        </div>
+        <div class="home-hero__mockup home-hero__mockup--product" aria-hidden="true">
+          <div class="home-hero__mockup-nav">
+            <strong>FLOW / WORKSPACE</strong>
+            <span>OVERVIEW&nbsp;&nbsp; REPORTS</span>
+          </div>
+          <div class="home-hero__dashboard-heading">
+            <span>MONDAY, 12 MAY</span>
+            <strong>Good morning,<br />Alex.</strong>
+          </div>
+          <div class="home-hero__dashboard">
+            <div class="home-hero__dashboard-stat">
+              <span>MONTHLY REVENUE</span>
+              <strong>$48,240</strong>
+              <small>+12.4% this month</small>
+            </div>
+            <div class="home-hero__dashboard-chart">
+              <span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+          <span class="home-hero__mockup-index">02 / CONCEPT</span>
+        </div>
+      </div>
+      <div class="home-hero__project-meta">
+        <div>
+          <span class="home-hero__project-category">CONCEPT PREVIEW</span>
+          <h2 class="home-hero__project-title">Product dashboard</h2>
+        </div>
+        <span class="home-hero__project-link" aria-hidden="true">↗</span>
+      </div>
+    </article>
+
+    <article
+      class="home-hero__project"
+      data-hero-slide
+      data-position="hidden"
+      role="group"
+      aria-roledescription="slide"
+      aria-label="Studio portfolio concept preview"
+    >
+      <div class="home-hero__project-window">
+        <div class="home-hero__browser-bar" aria-hidden="true">
+          <span class="home-hero__browser-mark">CE</span>
+          <span class="home-hero__browser-url">studio / concept preview</span>
+          <span class="home-hero__browser-dots"></span>
+        </div>
+        <div class="home-hero__mockup home-hero__mockup--studio" aria-hidden="true">
+          <div class="home-hero__mockup-nav">
+            <strong>OFFGRID®</strong>
+            <span>WORK&nbsp;&nbsp; STUDIO&nbsp;&nbsp; CONTACT</span>
+          </div>
+          <div class="home-hero__studio-heading">
+            <span>INDEPENDENT DESIGN STUDIO</span>
+            <strong>Make good<br />things happen.</strong>
+          </div>
+          <div class="home-hero__studio-grid">
+            <span></span><span></span><span></span>
+          </div>
+          <span class="home-hero__mockup-index">03 / CONCEPT</span>
+        </div>
+      </div>
+      <div class="home-hero__project-meta">
+        <div>
+          <span class="home-hero__project-category">CONCEPT PREVIEW</span>
+          <h2 class="home-hero__project-title">Studio portfolio</h2>
+        </div>
+        <span class="home-hero__project-link" aria-hidden="true">↗</span>
+      </div>
+    </article>
+    {{/if}}
+  </div>
+</div>

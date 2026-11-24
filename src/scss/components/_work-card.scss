@@ -1,0 +1,100 @@
+@use '../tokens' as *;
+
+.work-card {
+  display: grid;
+}
+
+.work-card__link {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.work-card__media {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 4 / 3;
+  padding: var(--space-4);
+  overflow: hidden;
+  background: var(--color-surface);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-card);
+  transition: border-color var(--duration-micro) var(--ease-transition);
+}
+
+.work-card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--duration-entrance) var(--ease-reveal);
+}
+
+.work-card__placeholder {
+  color: var(--color-gray);
+  font-size: var(--text-h2);
+  font-weight: var(--font-weight-medium);
+  letter-spacing: var(--tracking-heading);
+  transition: color var(--duration-micro) var(--ease-transition);
+}
+
+.work-card__action {
+  position: absolute;
+  right: var(--space-4);
+  bottom: var(--space-4);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-4);
+  background: var(--color-blue);
+  border-radius: var(--radius-pill);
+  color: var(--color-white);
+  font-size: var(--text-small);
+  font-weight: var(--font-weight-medium);
+  letter-spacing: var(--tracking-small);
+  opacity: 0;
+  transform: translateY(var(--space-2));
+  transition:
+    opacity var(--duration-micro) var(--ease-transition),
+    transform var(--duration-micro) var(--ease-transition);
+}
+
+.work-card__action-arrow {
+  font-size: var(--text-body);
+  letter-spacing: 0;
+}
+
+.work-card:hover .work-card__media,
+.work-card:focus-within .work-card__media {
+  border-color: var(--color-blue);
+}
+
+.work-card:hover .work-card__placeholder,
+.work-card:focus-within .work-card__placeholder {
+  color: var(--color-white);
+}
+
+.work-card:hover .work-card__image,
+.work-card:focus-within .work-card__image {
+  transform: scale(1.03);
+}
+
+.work-card:hover .work-card__action,
+.work-card:focus-within .work-card__action {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.work-card__meta {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.work-card__title {
+  font-size: var(--text-h3);
+}
+
+.work-card__tags {
+  color: var(--color-white);
+  font-size: var(--text-small);
+  letter-spacing: var(--tracking-small);
+}

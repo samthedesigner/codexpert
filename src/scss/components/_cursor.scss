@@ -1,0 +1,53 @@
+@use '../tokens' as *;
+
+.cursor {
+  display: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .cursor {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: var(--z-overlay);
+    display: block;
+    width: 0;
+    height: 0;
+    pointer-events: none;
+  }
+
+  .cursor__dot, .cursor__ring {
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  .cursor__dot {
+    width: var(--space-1);
+    height: var(--space-1);
+    background: var(--color-blue);
+  }
+
+  .cursor__ring {
+    width: var(--space-5);
+    height: var(--space-5);
+    border: var(--border-width) solid var(--color-blue);
+    opacity: 0.4;
+    transition:
+      opacity var(--duration-micro) var(--ease-transition),
+      transform var(--duration-micro) var(--ease-transition);
+  }
+
+  .cursor.is-active .cursor__ring {
+    opacity: 0.8;
+    transform: translate(-50%, -50%) scale(1.5);
+  }
+}
+
+.styleguide-cursor-stage .cursor {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+}

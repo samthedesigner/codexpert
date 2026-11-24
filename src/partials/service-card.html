@@ -1,0 +1,15 @@
+<li class="service-card"{{#if slug}} id="{{slug}}"{{/if}}>
+  <span class="service-card__number" aria-hidden="true">{{pad index}}</span>
+  {{#if icon}}
+  <svg class="service-card__icon" viewBox="0 0 24 24" aria-hidden="true">
+    <use href="/icons.svg#{{icon}}"></use>
+  </svg>
+  {{/if}}
+  <h2 class="service-card__title">{{title}}</h2>
+  <p class="service-card__text">{{description}}</p>
+  <a class="service-card__link" href="/contact.html">
+    <span>Discuss this service</span>
+    <span class="service-card__arrow" aria-hidden="true">→</span>
+    <span class="visually-hidden">: {{title}}</span>
+  </a>
+</li>

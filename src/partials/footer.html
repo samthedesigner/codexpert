@@ -1,0 +1,39 @@
+<footer class="site-footer" data-animate>
+  <div class="container">
+    <div class="site-footer__grid">
+      <div class="site-footer__brand">
+        <a class="wordmark" href="/index.html" aria-label="CodExpert — home">
+          <span class="wordmark__mark" aria-hidden="true">&lt;</span>
+          <span aria-hidden="true">Cod</span>
+          <span class="wordmark__accent" aria-hidden="true">Expert</span>
+          <span class="wordmark__mark" aria-hidden="true">/&gt;</span>
+        </a>
+        <p class="site-footer__tagline">Digital Agency</p>
+        <p class="site-footer__text">
+          Placeholder footer copy. Add a short positioning line here.
+        </p>
+        <div class="site-footer__contact">
+          <h2 class="site-footer__heading">Contact</h2>
+          <ul class="site-footer__list">
+            <li>
+              <a href="mailto:hello@codexpert.example">hello@codexpert.example</a>
+            </li>
+            <li><a href="/contact.html">Start a project</a></li>
+          </ul>
+        </div>
+      </div>
+      <div>
+        <h2 class="site-footer__heading">Services</h2>
+        <ul class="site-footer__list site-footer__list--services">
+          {{#each services}}
+          <li><a href="/services.html#{{slug}}">{{title}}</a></li>
+          {{/each}}
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <p>© {{year}} CodExpert. All rights reserved.</p>
+      <p>Placeholder content.</p>
+    </div>
+  </div>
+</footer>

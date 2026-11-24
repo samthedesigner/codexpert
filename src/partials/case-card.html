@@ -1,0 +1,75 @@
+<article class="case-card" data-case-card>
+  <div class="case-card__inner" data-case-inner>
+    <div class="case-card__frame">
+      <div class="case-card__screen">
+        {{> case-thumb variant=variant}}
+        <span class="case-card__action" aria-hidden="true">
+          Read case study
+          <span class="case-card__action-arrow">→</span>
+        </span>
+      </div>
+      <h3 class="case-card__title">{{label}}</h3>
+    </div>
+  </div>
+  <button
+    class="case-card__trigger"
+    type="button"
+    data-case-open
+    aria-haspopup="dialog"
+  >
+    <span class="visually-hidden">Read case study: {{title}}</span>
+  </button>
+  <template data-case-content>
+    <div class="case-modal__layout">
+      <div class="case-modal__main">
+        <p class="case-modal__eyebrow">{{tags}}</p>
+        <h2 class="case-modal__title">{{title}}</h2>
+        <p class="case-modal__summary">{{summary}}</p>
+        {{#if detailImage}}
+        <img
+          class="case-modal__image"
+          src="{{detailImage}}"
+          alt="{{detailAlt}}"
+          loading="lazy"
+        />
+        {{/if}}
+        <div class="case-modal__content">
+          {{#each content}}
+          {{#if (eq type "heading")}}
+          <h3 class="case-modal__heading">{{text}}</h3>
+          {{/if}}
+          {{#if (eq type "paragraph")}}
+          <p class="case-modal__paragraph">{{text}}</p>
+          {{/if}}
+          {{#if (eq type "list")}}
+          <ul class="case-modal__list">
+            {{#each items}}
+            <li>{{this}}</li>
+            {{/each}}
+          </ul>
+          {{/if}}
+          {{/each}}
+        </div>
+      </div>
+      <aside class="case-modal__aside">
+        <div class="case-modal__preview">
+          {{> case-thumb variant=variant}}
+        </div>
+        <dl class="case-modal__facts">
+          <div class="case-modal__fact">
+            <dt>Client</dt>
+            <dd>{{client}}</dd>
+          </div>
+          <div class="case-modal__fact">
+            <dt>Year</dt>
+            <dd>{{year}}</dd>
+          </div>
+          <div class="case-modal__fact">
+            <dt>Services</dt>
+            <dd>{{services}}</dd>
+          </div>
+        </dl>
+      </aside>
+    </div>
+  </template>
+</article>
