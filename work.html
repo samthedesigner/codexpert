@@ -1,28 +1,63 @@
 <!doctype html>
 <html lang="en">
 {{> head}}
-<body>
+<body class="page-inner">
   {{> header}}
   <main id="main" class="site-main">
-    <section class="page-hero">
+    <section class="page-hero" data-hero>
+      <canvas
+        class="page-hero__canvas"
+        data-hero-canvas
+        aria-hidden="true"
+      ></canvas>
       <div class="container" data-parallax="32">
         {{> section-label label="Work"}}
         <h1 class="page-hero__title">Selected work.</h1>
-        <p class="page-hero__text" data-animate>
+        <p class="page-hero__text">
           Placeholder intro. Case studies, outcomes and project details will be
           published here.
         </p>
+        <div class="page-hero__actions">
+          <a class="button button--primary" href="/contact.html">Start a project</a>
+          <a class="button button--secondary" href="/services.html">Explore services</a>
+        </div>
       </div>
     </section>
 
-    <section class="section">
+    <section class="section section--light selected-work work-page" id="work" aria-labelledby="work-title">
       <div class="container" data-parallax="32">
-        <div class="work-grid" data-animate="stagger">
-          {{> work-card title="Project placeholder" tags="Placeholder category"}}
-          {{> work-card title="Project placeholder" tags="Placeholder category"}}
-          {{> work-card title="Project placeholder" tags="Placeholder category"}}
+        <div class="selected-work__header" data-animate>
+          <div class="selected-work__intro">
+            {{> section-label label="Case studies"}}
+            <h2 class="selected-work__title" id="work-title">All work.</h2>
+          </div>
+          <div class="selected-work__lead">
+            <p class="section__text selected-work__text">
+              Placeholder case studies. Open a card to read the full detail. Real
+              project work will be published here.
+            </p>
+            <a class="section-link" href="/contact.html">
+              <span>Start a project</span>
+              <span class="section-link__arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
         </div>
+
+        {{#if caseStudies.length}}
+        <div class="case-collage" data-animate="stagger">
+          {{#each caseStudies}}
+          {{> case-card}}
+          {{/each}}
+        </div>
+        {{else}}
+        <div class="selected-work__empty" data-animate>
+          <span class="selected-work__empty-mark" aria-hidden="true">&lt;/&gt;</span>
+          <p class="selected-work__empty-text">Case studies are on the way.</p>
+        </div>
+        {{/if}}
       </div>
+
+      {{> case-modal}}
     </section>
   </main>
   {{> cursor}}

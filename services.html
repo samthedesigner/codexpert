@@ -1,22 +1,50 @@
 <!doctype html>
 <html lang="en">
 {{> head}}
-<body>
+<body class="page-inner">
   {{> header}}
   <main id="main" class="site-main">
-    <section class="page-hero">
+    <section class="page-hero" data-hero>
+      <canvas
+        class="page-hero__canvas"
+        data-hero-canvas
+        aria-hidden="true"
+      ></canvas>
       <div class="container" data-parallax="32">
         {{> section-label label="Services"}}
         <h1 class="page-hero__title">Services built around outcomes.</h1>
-        <p class="page-hero__text" data-animate>
-          Placeholder intro. Eleven services, one team. Replace this copy with
+        <p class="page-hero__text">
+          Placeholder intro. Twelve services, one team. Replace this copy with
           the final services positioning.
         </p>
+        <div class="page-hero__actions">
+          <a class="button button--primary" href="/contact.html">Start a project</a>
+          <a class="button button--secondary" href="/work.html">View work</a>
+        </div>
       </div>
     </section>
 
-    <section class="section">
+    <section class="section section--light page-services" aria-labelledby="services-list-title">
       <div class="container" data-parallax="32">
+        <div class="section__header section__header--split" data-animate>
+          <div>
+            {{> section-label label="What we do"}}
+            <h2 class="section__title" id="services-list-title">
+              Twelve services, one team.
+            </h2>
+          </div>
+          <div class="section__lead">
+            <p class="section__text">
+              Placeholder copy. Describe how the services combine, the way work
+              is scoped and what clients can expect from a project.
+            </p>
+            <a class="section-link" href="/contact.html">
+              <span>Discuss your project</span>
+              <span class="section-link__arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+
         <ul class="service-list" data-animate="stagger">
           {{#each services}}
           {{> service-card title=title description=description icon=icon slug=slug index=@index}}

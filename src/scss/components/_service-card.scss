@@ -66,3 +66,12 @@
 .service-card__link:focus-visible .service-card__arrow {
   transform: translateX(var(--space-1));
 }
+
+.section--light .service-card {
+  background: var(--color-white);
+}
+
+.section--light .service-card:hover,
+.section--light .service-card:focus-within {
+  background: var(--color-service-card-active);
+}

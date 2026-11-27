@@ -44,6 +44,45 @@
   margin-top: var(--space-6);
 }
 
+.site-footer__social .site-footer__heading {
+  margin-top: var(--space-6);
+}
+
+.site-footer__social-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.site-footer__social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  color: var(--color-white);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-pill);
+  transition:
+    color var(--duration-micro) var(--ease-transition),
+    border-color var(--duration-micro) var(--ease-transition);
+}
+
+.site-footer__social-link svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.site-footer__social-link:hover {
+  color: var(--color-blue);
+  border-color: var(--color-blue);
+}
+
+.site-footer__social-link:focus-visible {
+  outline: 2px solid var(--color-blue);
+  outline-offset: 2px;
+}
+
 .site-footer__list {
   display: grid;
   gap: var(--space-2);

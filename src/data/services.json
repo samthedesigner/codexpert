@@ -22,55 +22,62 @@
   },
   {
     "id": 4,
-    "title": "Custom Checkout & Third-party App Integration",
-    "description": "Placeholder description for Custom Checkout & Third-party App Integration. Replace with final service copy.",
+    "title": "Custom Checkout",
+    "description": "Placeholder description for Custom Checkout. Replace with final service copy.",
     "icon": "shopping-cart",
-    "slug": "custom-checkout-third-party-app-integration"
+    "slug": "custom-checkout"
   },
   {
     "id": 5,
+    "title": "Third-party App Integration",
+    "description": "Placeholder description for Third-party App Integration. Replace with final service copy.",
+    "icon": "plug",
+    "slug": "third-party-app-integration"
+  },
+  {
+    "id": 6,
     "title": "Data Migration",
     "description": "Placeholder description for Data Migration. Replace with final service copy.",
     "icon": "database",
     "slug": "data-migration"
   },
   {
-    "id": 6,
+    "id": 7,
     "title": "Custom Apps/Plugins",
     "description": "Placeholder description for Custom Apps/Plugins. Replace with final service copy.",
     "icon": "puzzle",
     "slug": "custom-apps-plugins"
   },
   {
-    "id": 7,
+    "id": 8,
     "title": "Site Optimization",
     "description": "Placeholder description for Site Optimization. Replace with final service copy.",
     "icon": "gauge",
     "slug": "site-optimization"
   },
   {
-    "id": 8,
+    "id": 9,
     "title": "ADS Compliance",
     "description": "Placeholder description for ADS Compliance. Replace with final service copy.",
     "icon": "shield-check",
     "slug": "ads-compliance"
   },
   {
-    "id": 9,
+    "id": 10,
     "title": "Web/Mobile App",
     "description": "Placeholder description for Web/Mobile App. Replace with final service copy.",
     "icon": "device-mobile",
     "slug": "web-mobile-app"
   },
   {
-    "id": 10,
+    "id": 11,
     "title": "SEO/AEO/AGO Optimization",
     "description": "Placeholder description for SEO/AEO/AGO Optimization. Replace with final service copy.",
     "icon": "search",
     "slug": "seo-aeo-ago-optimization"
   },
   {
-    "id": 11,
+    "id": 12,
     "title": "Digital Marketing",
     "description": "Placeholder description for Digital Marketing. Replace with final service copy.",
     "icon": "speakerphone",

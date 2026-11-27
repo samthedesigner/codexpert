@@ -1,43 +1,130 @@
 <!doctype html>
 <html lang="en">
 {{> head}}
-<body>
+<body class="page-inner">
   {{> header}}
   <main id="main" class="site-main">
-    <section class="page-hero">
+    <section class="page-hero" data-hero>
+      <canvas
+        class="page-hero__canvas"
+        data-hero-canvas
+        aria-hidden="true"
+      ></canvas>
       <div class="container" data-parallax="32">
         {{> section-label label="About"}}
         <h1 class="page-hero__title">A digital agency focused on what ships.</h1>
-        <p class="page-hero__text" data-animate>
+        <p class="page-hero__text">
           Placeholder intro. Explain who CodExpert is, how the team works and
           what clients can expect.
         </p>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container" data-parallax="32">
-        <div class="section__header" data-animate>
-          {{> section-label label="Who we are"}}
-          <h2 class="section__title">A small team with a wide skill set.</h2>
-          <p class="section__text">
-            Placeholder copy. Add the agency story, team background and the kind
-            of work the team is known for.
-          </p>
+        <div class="page-hero__actions">
+          <a class="button button--primary" href="/contact.html">Start a project</a>
+          <a class="button button--secondary" href="/services.html">Explore services</a>
         </div>
       </div>
     </section>
 
-    <section class="section section--surface">
+    <section class="section section--light about-intro" aria-labelledby="about-team-title">
       <div class="container" data-parallax="32">
-        <div class="section__header" data-animate>
-          {{> section-label label="How we work"}}
-          <h2 class="section__title">Clear process. No surprises.</h2>
-          <p class="section__text">
-            Placeholder copy. Describe the process from discovery through
-            launch, and how communication works.
-          </p>
+        <div class="section__header section__header--split" data-animate>
+          <div>
+            {{> section-label label="Who we are"}}
+            <h2 class="section__title" id="about-team-title">
+              A small team with a wide skill set.
+            </h2>
+          </div>
+          <div class="section__lead">
+            <p class="section__text">
+              Placeholder copy. Add the agency story, team background and the
+              kind of work the team is known for.
+            </p>
+            <a class="section-link" href="/services.html">
+              <span>See what we do</span>
+              <span class="section-link__arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
         </div>
+
+        <div class="about-values" data-animate="stagger">
+          <article class="about-value">
+            <span class="about-value__index" aria-hidden="true">01</span>
+            <h3 class="about-value__title">Senior by default</h3>
+            <p class="about-value__text">
+              Placeholder principle. Replace with how the team is structured and
+              who does the work.
+            </p>
+          </article>
+          <article class="about-value">
+            <span class="about-value__index" aria-hidden="true">02</span>
+            <h3 class="about-value__title">Built for handover</h3>
+            <p class="about-value__text">
+              Placeholder principle. Replace with how documentation, support and
+              ownership are handled.
+            </p>
+          </article>
+          <article class="about-value">
+            <span class="about-value__index" aria-hidden="true">03</span>
+            <h3 class="about-value__title">Outcomes over output</h3>
+            <p class="about-value__text">
+              Placeholder principle. Replace with how success is measured on a
+              project.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--surface about-process" aria-labelledby="about-process-title">
+      <div class="container" data-parallax="32">
+        <div class="section__header section__header--split" data-animate>
+          <div>
+            {{> section-label label="How we work"}}
+            <h2 class="section__title" id="about-process-title">
+              Clear process. No surprises.
+            </h2>
+          </div>
+          <div class="section__lead">
+            <p class="section__text">
+              Placeholder copy. Describe the process from discovery through
+              launch, and how communication works.
+            </p>
+          </div>
+        </div>
+
+        <ol class="about-process__list" data-animate="stagger">
+          <li class="about-process__step">
+            <span class="about-process__index" aria-hidden="true">01</span>
+            <h3 class="about-process__title">Discover</h3>
+            <p class="about-process__text">
+              Placeholder step. Replace with how goals, scope and constraints are
+              agreed.
+            </p>
+          </li>
+          <li class="about-process__step">
+            <span class="about-process__index" aria-hidden="true">02</span>
+            <h3 class="about-process__title">Design</h3>
+            <p class="about-process__text">
+              Placeholder step. Replace with how direction, prototypes and
+              reviews are handled.
+            </p>
+          </li>
+          <li class="about-process__step">
+            <span class="about-process__index" aria-hidden="true">03</span>
+            <h3 class="about-process__title">Build</h3>
+            <p class="about-process__text">
+              Placeholder step. Replace with how the build is delivered and
+              tested.
+            </p>
+          </li>
+          <li class="about-process__step">
+            <span class="about-process__index" aria-hidden="true">04</span>
+            <h3 class="about-process__title">Launch</h3>
+            <p class="about-process__text">
+              Placeholder step. Replace with how launch, handover and support
+              work.
+            </p>
+          </li>
+        </ol>
       </div>
     </section>
   </main>

@@ -16,3 +16,47 @@
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+
+.work-page.selected-work {
+  --color-border: var(--color-border-light);
+}
+
+.work-page.selected-work .section-label {
+  color: var(--color-black);
+}
+
+.work-page.selected-work .section-label__bracket {
+  color: var(--color-blue);
+}
+
+.work-page.selected-work .selected-work__title,
+.work-page.selected-work .selected-work__text {
+  color: var(--color-black);
+}
+
+.work-page.selected-work .selected-work__link,
+.work-page.selected-work .selected-work__link-arrow {
+  color: var(--color-blue);
+}
+
+.work-page.selected-work .selected-work__link {
+  border-color: var(--color-blue);
+}
+
+.work-page.selected-work .selected-work__link:hover,
+.work-page.selected-work .selected-work__link:hover .selected-work__link-arrow {
+  border-color: var(--color-blue-hover);
+  color: var(--color-blue-hover);
+}
+
+.work-page.selected-work .selected-work__empty {
+  color: var(--color-black);
+}
+
+.work-page.selected-work .selected-work__empty-mark {
+  color: var(--color-blue);
+}
+
+.work-page.selected-work .selected-work__empty-text {
+  color: var(--color-gray);
+}
